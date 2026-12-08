@@ -30,6 +30,8 @@ $ ls projects/
 |---|---|---|
 | **CampusConnect** | College event management and student registration. Team project using Java Servlets, MySQL, HTML, CSS and JavaScript. | [Live](https://campus-connect-g25s.onrender.com) · [Code](https://github.com/VPMR/CampusConnect) |
 | **EcoTrack** | Carbon footprint calculator web app built with Java. | [Live](https://ecotrack-msb7.onrender.com) · [Code](https://github.com/VPMR/EcoTrack) |
+| **FitBite** | Fitness web app that swaps food cravings for healthier options, with water, meal and habit tracking. Built with HTML, CSS, JavaScript and Node.js. | [Code](https://github.com/VPMR/FitBite) |
+| **ClinicBooking** | Online clinic appointment booking, with a patient site and a doctor site. Built with HTML, CSS, JavaScript and SQL. | [Code](https://github.com/VPMR/ClinicBooking) |
 
 ## `~/` stack
 
