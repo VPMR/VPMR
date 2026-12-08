@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/vishnupriya-ramesh-b96104392/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&labelColor=0d1117" alt="LinkedIn"></a>
   <a href="https://campus-connect-g25s.onrender.com"><img src="https://img.shields.io/badge/CampusConnect-Live-39d353?style=for-the-badge&labelColor=0d1117" alt="CampusConnect live site"></a>
-  <a href="https://github.com/VPMR/EcoTrack"><img src="https://img.shields.io/badge/EcoTrack-Code-58a6ff?style=for-the-badge&labelColor=0d1117" alt="EcoTrack code"></a>
+  <a href="https://ecotrack-msb7.onrender.com"><img src="https://img.shields.io/badge/EcoTrack-Live-39d353?style=for-the-badge&labelColor=0d1117" alt="EcoTrack live site"></a>
 </p>
 
 ## `~/` whoami
@@ -29,7 +29,7 @@ $ ls projects/
 | Project | What it does | Links |
 |---|---|---|
 | **CampusConnect** | College event management and student registration. Team project using Java Servlets, MySQL, HTML, CSS and JavaScript. | [Live](https://campus-connect-g25s.onrender.com) · [Code](https://github.com/VPMR/CampusConnect) |
-| **EcoTrack** | Carbon footprint calculator web app built with Java. | [Code](https://github.com/VPMR/EcoTrack) |
+| **EcoTrack** | Carbon footprint calculator web app built with Java. | [Live](https://ecotrack-msb7.onrender.com) · [Code](https://github.com/VPMR/EcoTrack) |
 
 ## `~/` stack
 
