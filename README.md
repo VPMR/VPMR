@@ -17,8 +17,8 @@ $ cat about.txt
 Hi, I'm **Vishnupriya**, a 2nd-year Information Technology student at Rajalakshmi Engineering College.
 
 - I build web apps with Java and MySQL
-- I've led a hackathon team, handling the backend and coordination
-- I enjoy UI/UX and have taken part in design workshops
+- I'm exploring AI, and built a Python bot that answers questions from my own DBMS notes
+- I code in C, Java and Python, and I'm currently learning full-stack development
 
 ## `~/` projects
 
